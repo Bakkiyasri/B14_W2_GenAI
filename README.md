@@ -1,2 +1,6 @@
-# B14_W2_GenAI
-
+# Learn About GenAI Concepts: 
+    - Prompt Engineering
+    - JSON Prompting
+    - LangChain Ecosystems
+    - Introduction to RAG
+    - LangChain Advanced
