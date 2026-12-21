@@ -1,0 +1,34 @@
+{
+    "subject": "A playful baby Nilgiri tahr (kid) with soft woolly light-brown fur bounding happily across rocky grassy terrain, ears perked forward, running toward its mother Nilgiri tahr standing protectively on a rocky outcrop nearby with a gentle gaze.",
+    "setting": {
+        "place": "High-altitude shola grasslands and misty cliff ridges of the Western Ghats, Tamil Nadu and Kerala, carpeted with vibrant blooming blue-violet Neelakurinji (Kurinji poo) flowers in the background",
+        "era": "Contemporary",
+        "time_of_day": "Early morning"
+    },
+    "lighting": "Soft golden-hour sunrise light filtering through rolling mountain mist, creating delicate rim lighting on the goats' fur and highlighting dew drops on the Kurinji blossoms",
+    "camera": {
+        "shot": "Action wildlife photograph capturing mid-stride motion of the running kid with slight background bokeh",
+        "lens": "200mm telephoto lens, f/4",
+        "angle": "Low-angle eye-level perspective to emphasize the height of the ridges and the joyful leap of the baby tahr"
+    },
+    "palette": [
+        "Deep violet-blue",
+        "Lush emerald green",
+        "Warm golden amber",
+        "Soft misty white",
+        "Earthy slate brown"
+    ],
+    "style": "National Geographic style photorealistic wildlife photography, crisp natural textures, authentic animal anatomy, rich depth of field",
+    "aspect_ratio": "16:9",
+    "avoid": [
+        "cartoon",
+        "illustration",
+        "extra limbs",
+        "distorted horns",
+        "artificial neon colors",
+        "over-saturated flowers",
+        "text",
+        "watermark",
+        "blurry subject"
+    ]
+}

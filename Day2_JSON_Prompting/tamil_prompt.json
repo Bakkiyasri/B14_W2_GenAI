@@ -1,0 +1,28 @@
+{
+    "subject": "Adult Nilgiri tahr standing alert on a rocky cliff ledge, dense blue-violet kurinji poo blooming across the highland slope behind",
+    "setting": {
+        "place": "High-altitude shola grassland and steep cliffs of the Western Ghats, Tamil Nadu",
+        "era": "Present day",
+        "time_of_day": "Early dawn"
+    },
+    "lighting": "Soft cool morning mist with warm golden sunrise rays breaking over distant ridges",
+    "camera": {
+        "shot": "Wide establishing shot",
+        "lens": "24mm",
+        "angle": "Eye-level across a rocky gorge"
+    },
+    "palette": [
+        "violet-blue",
+        "moss green",
+        "warm amber"
+    ],
+    "style": "Cinematic wildlife documentary photography, natural grain, realistic textures",
+    "aspect_ratio": "16:9",
+    "avoid": [
+        "humans",
+        "fences",
+        "text overlays",
+        "oversaturated neon colors",
+        "ai plastic skin"
+    ]
+}

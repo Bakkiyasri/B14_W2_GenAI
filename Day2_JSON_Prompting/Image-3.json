@@ -1,0 +1,36 @@
+{
+    "subject": "An endearing baby Nilgiri tahr (Varaiyadu kid) with soft woolly light-brown fur affectionately nuzzling its forehead against its mother's face while gently holding a freshly plucked blue-violet Neelakurinji (Kurinji poo) flower in its mouth as a loving gesture. The mother Nilgiri tahr leans her head down warmly with closed or softened eyes, resting her snout close to her kid on a mossy rocky ledge.",
+    "setting": {
+        "place": "High-altitude shola grasslands and misty cliff ridges of the Western Ghats, Tamil Nadu and Kerala, with rolling hills blanketed in blooming blue-violet Neelakurinji (Kurinji poo) flowers in the background",
+        "era": "Contemporary",
+        "time_of_day": "Early morning"
+    },
+    "lighting": "Soft golden-hour sunrise light filtering through drifting mountain mist, creating a warm glowing rim light around the goats' woolly fur and gently illuminating the violet petals of the Kurinji flower in the kid's mouth",
+    "camera": {
+        "shot": "Intimate wildlife close-up portrait capturing the tender bond between mother and kid with a creamy, softly blurred background of flower-covered ridges",
+        "lens": "200mm telephoto lens, f/2.8",
+        "angle": "Eye-level perspective to emphasize the emotional connection and delicate expressions of both animals"
+    },
+    "palette": [
+        "Deep violet-blue",
+        "Warm golden amber",
+        "Lush emerald green",
+        "Soft misty white",
+        "Earthy slate brown"
+    ],
+    "style": "National Geographic style photorealistic wildlife photography, crisp natural fur and flower textures, authentic Nilgiri tahr anatomy, shallow depth of field, heartwarming storytelling",
+    "aspect_ratio": "16:9",
+    "avoid": [
+        "cartoon",
+        "illustration",
+        "3D render",
+        "extra limbs",
+        "distorted horns",
+        "floating flower",
+        "unnatural mouth or jaw",
+        "over-saturated neon colors",
+        "text",
+        "watermark",
+        "blurry subject"
+    ]
+}

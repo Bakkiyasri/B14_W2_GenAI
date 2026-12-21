@@ -1,0 +1,36 @@
+{
+    "subject": "An adorable baby Nilgiri tahr (Varaiyadu kid) with soft woolly light-brown fur and bright, joyful eyes, happily bounding forward with a freshly plucked blue-violet Neelakurinji (Kurinji poo) flower gently held in its mouth, running to offer it to its mother Nilgiri tahr standing warmly on a grassy ledge nearby with her head lowered affectionately toward her kid.",
+    "setting": {
+        "place": "High-altitude rolling shola grasslands and misty cliff ridges of the Western Ghats, carpeted with vast patches of blooming blue-violet Neelakurinji (Kurinji poo) flowers stretching across the hills in the background",
+        "era": "Contemporary",
+        "time_of_day": "Early morning"
+    },
+    "lighting": "Warm golden-hour sunrise light breaking through soft drifting mountain mist, creating a gentle rim light along the goats' fur and illuminating the delicate petals of the Kurinji flower in the kid's mouth",
+    "camera": {
+        "shot": "Candid wildlife action shot freezing the kid mid-stride with a soft natural bokeh behind the mother and flower-covered slopes",
+        "lens": "200mm telephoto lens, f/4",
+        "angle": "Low-angle eye-level perspective to capture the intimate expression between the kid and its mother against the dramatic mountain backdrop"
+    },
+    "palette": [
+        "Deep violet-blue",
+        "Lush emerald green",
+        "Warm golden amber",
+        "Soft misty white",
+        "Earthy slate brown"
+    ],
+    "style": "National Geographic style photorealistic wildlife photography, crisp natural fur and flower textures, authentic Nilgiri tahr anatomy, cinematic depth of field, heartwarming storytelling composition",
+    "aspect_ratio": "16:9",
+    "avoid": [
+        "cartoon",
+        "illustration",
+        "3D render",
+        "extra limbs",
+        "distorted horns",
+        "floating flower",
+        "unnatural jaw or mouth",
+        "over-saturated neon colors",
+        "text",
+        "watermark",
+        "blurry subject"
+    ]
+}
